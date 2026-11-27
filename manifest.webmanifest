@@ -1,0 +1,20 @@
+{
+  "id": "./ToneAndTune.html",
+  "name": "Tune & Tone",
+  "short_name": "Tune & Tone",
+  "description": "A practical guitar and bass tuner with song-inspired tone starting points.",
+  "start_url": "./ToneAndTune.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c2529",
+  "theme_color": "#1c2529",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
